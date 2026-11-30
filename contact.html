@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-i18n="k134">Contact et demande de devis | TFC Casablanca</title>
+    <meta name="description"
+        content="Contactez TFC pour une demande de devis en climatisation, plomberie, traitement des eaux ou génie thermique au Maroc."
+        data-i18n-content="k135">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contact et demande de devis | TFC Casablanca">
+    <meta property="og:description"
+        content="Contactez TFC pour une demande de devis en climatisation, plomberie, traitement des eaux ou génie thermique au Maroc.">
+    <meta property="og:image" content="assets/images/og.svg">
+    <meta property="og:locale" content="fr_MA">
+    <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <a class="skip" href="#main" data-i18n="k49">Aller au contenu</a>
+    <header class="hdr" id="hdr">
+        <div class="wrap hdr-in">
+            <a class="logo" href="index.html" aria-label="TFC"><img src="assets/logo/logo.svg" alt="TFC" width="110"
+                    height="32"></a>
+            <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" data-i18n-aria-label="k50"
+                aria-label="Menu"><span></span><span></span><span></span></button>
+            <nav id="nav" class="nav">
+                <ul>
+                    <li><a href="index.html" data-i18n="k43">Accueil</a></li>
+                    <li><a href="about.html" data-i18n="k44">À propos</a></li>
+                    <li><a href="services.html" data-i18n="k45">Nos expertises</a></li>
+                    <li><a href="projects.html" data-i18n="k37">Nos réalisations</a></li>
+                    <li><a href="contact.html" aria-current="page" data-i18n="k46">Contact</a></li>
+                </ul>
+                <div class="nav-act">
+                    <div class="lang" role="group" aria-label="Langue / Language"><button
+                            data-lang="fr">FR</button><button data-lang="en">EN</button></div>
+                    <a class="btn btn-acc" href="contact.html" data-i18n="k6">Demander un devis</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+        <section class="phero">
+            <div class="wrap">
+                <h1 data-i18n="k2">Contactez-nous</h1>
+                <p data-i18n="k113">Décrivez votre projet : nous étudierons vos besoins.</p>
+            </div>
+        </section>
+        <section class="sec">
+            <div class="wrap cgrid">
+                <form id="cf" class="form rv" novalidate>
+                    <h2 data-i18n="k6">Demander un devis</h2>
+                    <div class="row2">
+                        <div class="f"><label for="lname" data-i18n="k114">Nom</label><input id="lname" name="lname"
+                                type="text" required autocomplete="family-name"><small class="err" id="e-lname"
+                                aria-live="polite"></small></div>
+                        <div class="f"><label for="fname" data-i18n="k115">Prénom</label><input id="fname" name="fname"
+                                type="text" required autocomplete="given-name"><small class="err" id="e-fname"
+                                aria-live="polite"></small></div>
+                    </div>
+                    <div class="f"><label for="company" data-i18n="k116">Société</label><input id="company"
+                            name="company" type="text" autocomplete="organization"><small class="err" id="e-company"
+                            aria-live="polite"></small></div>
+                    <div class="row2">
+                        <div class="f"><label for="email" data-i18n="k117">Adresse e-mail</label><input id="email"
+                                name="email" type="email" required autocomplete="email"><small class="err" id="e-email"
+                                aria-live="polite"></small></div>
+                        <div class="f"><label for="phone" data-i18n="k118">Téléphone</label><input id="phone"
+                                name="phone" type="tel" required autocomplete="tel"><small class="err" id="e-phone"
+                                aria-live="polite"></small></div>
+                    </div>
+                    <div class="f"><label for="domain" data-i18n="k119">Domaine d'activité concerné</label><select
+                            id="domain" name="domain" required>
+                            <option value="" data-i18n="k120">Sélectionner…</option>
+                            <option value="clim" data-i18n="k18">Climatisation</option>
+                            <option value="plomb" data-i18n="k20">Plomberie</option>
+                            <option value="eau" data-i18n="k22">Traitement des eaux</option>
+                            <option value="therm" data-i18n="k24">Génie thermique</option>
+                            <option value="autre" data-i18n="k112">Autre</option>
+                        </select><small class="err" id="e-domain" aria-live="polite"></small></div>
+                    <div class="f"><label for="subject" data-i18n="k121">Objet de la demande</label><input id="subject"
+                            name="subject" type="text" required autocomplete=""><small class="err" id="e-subject"
+                            aria-live="polite"></small></div>
+                    <div class="f"><label for="message" data-i18n="k122">Message</label><textarea id="message"
+                            name="message" rows="5" required></textarea><small class="err" id="e-message"
+                            aria-live="polite"></small></div>
+                    <div class="f chkb"><input id="priv" type="checkbox" required><label for="priv"
+                            data-i18n="k123">J'accepte que mes données soient utilisées pour traiter ma demande
+                            (politique de confidentialité).</label><small class="err" id="e-priv"
+                            aria-live="polite"></small></div>
+                    <button class="btn btn-acc" type="submit" data-i18n="k124">Envoyer ma demande</button>
+                    <p id="fs" class="fs" role="status" aria-live="polite"></p>
+                </form>
+                <aside class="info rv">
+                    <h2 data-i18n="k125">Nos coordonnées</h2>
+                    <ul class="ci">
+                        <li><b data-i18n="k126">Adresse</b><span data-c="address">—</span></li>
+                        <li><b data-i18n="k127">Ville</b><span data-c="city">—</span></li>
+                        <li><b data-i18n="k128">Pays</b><span data-i18n="k129">Maroc</span></li>
+                        <li><b data-i18n="k118">Téléphone</b><span data-c="phone">—</span></li>
+                        <li><b data-i18n="k130">E-mail</b><span data-c="email">—</span></li>
+                    </ul>
+                    <div class="btns"><a class="btn btn-pri disabled" data-act="tel" href="#"
+                            data-i18n="k131">Appeler</a><a class="btn btn-pri disabled" data-act="mail" href="#"
+                            data-i18n="k132">Écrire</a></div>
+                </aside>
+            </div>
+        </section>
+    </main>
+    <footer class="ftr">
+        <div class="wrap ftr-grid">
+            <div><img src="assets/logo/logo.svg" alt="TFC" width="110" height="32" class="ftr-logo">
+                <p data-i18n="k51">TFC accompagne vos projets de climatisation, de plomberie, de traitement des eaux et
+                    de génie thermique au Maroc.</p>
+            </div>
+            <div>
+                <h3 data-i18n="k52">Navigation</h3>
+                <ul>
+                    <li><a href="index.html" data-i18n="k43">Accueil</a></li>
+                    <li><a href="about.html" data-i18n="k44">À propos</a></li>
+                    <li><a href="services.html" data-i18n="k45">Nos expertises</a></li>
+                    <li><a href="projects.html" data-i18n="k37">Nos réalisations</a></li>
+                    <li><a href="contact.html" data-i18n="k46">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 data-i18n="k53">Nos expertises</h3>
+                <ul>
+                    <li><a href="services.html#clim" data-i18n="k18">Climatisation</a></li>
+                    <li><a href="services.html#plomb" data-i18n="k20">Plomberie</a></li>
+                    <li><a href="services.html#eau" data-i18n="k22">Traitement des eaux</a></li>
+                    <li><a href="services.html#therm" data-i18n="k24">Génie thermique</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 data-i18n="k46">Contact</h3>
+                <ul class="ci">
+                    <li><span data-c="address">—</span></li>
+                    <li><span data-c="phone">—</span></li>
+                    <li><span data-c="email">—</span></li>
+                </ul>
+                <div class="lang" role="group" aria-label="Langue / Language"><button data-lang="fr">FR</button><button
+                        data-lang="en">EN</button></div>
+            </div>
+        </div>
+        <div class="wrap copy"><span>© <span id="yr">2026</span> TRAVAUX DE FLUIDE DE CASABLANCA (TFC). <span
+                    data-i18n="k54">Tous droits réservés.</span></span></div>
+    </footer>
+    <button class="totop" id="totop" data-i18n-aria-label="k55" aria-label="Retour en haut">&#8593;</button>
+    <script src="js/translations.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+
+</html>
